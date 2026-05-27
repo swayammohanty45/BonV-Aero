@@ -1,0 +1,8 @@
+# Vehicle Tracker — Python dependencies
+# Install with:  pip install -r requirements.txt
+#
+# IMPORTANT: opencv-CONTRIB-python is required (not plain opencv-python),
+# because the CSRT / KCF / MIL trackers live in the contrib modules.
+
+opencv-contrib-python>=4.8.0
+numpy>=1.24.0
